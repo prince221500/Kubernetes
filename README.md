@@ -7,7 +7,8 @@
 4. **Port forwarding:** Create an Nginx Pod named `web-pod`. Forward host port `8080` to container port `80` and open the application in a browser.
 
 `kubectl wait --for=condition=Ready pod/web-pod`
-'kubectl port-forward pod/web-pod 8080:80'
+`kubectl port-forward pod/web-pod 8080:80`
+
 
 6. **Execute inside a container:** Create a Pod named `ubuntu-pod` with an Ubuntu container. Execute `/bin/bash` inside the container using `kubectl exec`.
 
