@@ -1,0 +1,8 @@
+
+#terminal command
+
+Create an Nginx Pod named web-pod---->>
+kubectl run web-pod --image=nginx --port=80
+
+
+kubectl port-forward pod/web-pod 8080:80
