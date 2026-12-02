@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-q1 
+spec:
+  containers:
+  - name: my-container
+    image: nginx
