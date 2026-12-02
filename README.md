@@ -6,6 +6,9 @@
 
 4. **Port forwarding:** Create an Nginx Pod named `web-pod`. Forward host port `8080` to container port `80` and open the application in a browser.
 
-5. **Execute inside a container:** Create a Pod named `ubuntu-pod` with an Ubuntu container. Execute `/bin/bash` inside the container using `kubectl exec`.
+'kubectl wait --for=condition=Ready pod/web-pod'
+'kubectl port-forward pod/web-pod 8080:80'
 
-6. **Web server & helper container:** A developer wants to run a web server and a helper container inside the same Pod. Create a Pod named `app-pod` with an Nginx container and an Ubuntu container. The Ubuntu container should execute `sleep 3600`. Apply the YAML and execute a command inside the Ubuntu container.
+6. **Execute inside a container:** Create a Pod named `ubuntu-pod` with an Ubuntu container. Execute `/bin/bash` inside the container using `kubectl exec`.
+
+7. **Web server & helper container:** A developer wants to run a web server and a helper container inside the same Pod. Create a Pod named `app-pod` with an Nginx container and an Ubuntu container. The Ubuntu container should execute `sleep 3600`. Apply the YAML and execute a command inside the Ubuntu container.
