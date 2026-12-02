@@ -5,7 +5,6 @@
 3. **Container command:** Create a Pod named `command-pod` with a BusyBox container that executes `echo Hello Kubernetes` using the `command` field.
 
 4. **Port forwarding:** Create an Nginx Pod named `web-pod`. Forward host port `8080` to container port `80` and open the application in a browser.
-
 `kubectl wait --for=condition=Ready pod/web-pod`<br>
 `kubectl port-forward pod/web-pod 8080:80`
 
